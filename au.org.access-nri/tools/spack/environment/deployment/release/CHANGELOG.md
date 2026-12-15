@@ -1,5 +1,9 @@
 # Release General Software `spack.yaml` Schema Changelog
 
+## 3-0-0
+
+* Require reserved definition `_hpcs`: a list of the HPCs the manifest is deployed to, such as `[Gadi]` or `[Gadi, Setonix]`
+
 ## 2-0-3
 
 * Remove references to `spack.definitions[].ROOT_*`
