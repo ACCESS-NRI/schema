@@ -1,5 +1,9 @@
 # Release `spack.yaml` Schema Changelog
 
+## 3-1-1
+
+* Remove references to `spack.definitions[].ROOT_*`
+
 ## 3-1-0
 
 * Change `spack.packages.*.require[]` to only accept non-`@git.` versions for release
