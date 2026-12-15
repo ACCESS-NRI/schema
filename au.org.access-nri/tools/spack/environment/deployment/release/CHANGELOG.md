@@ -1,5 +1,9 @@
 # Release General Software `spack.yaml` Schema Changelog
 
+## 2-0-3
+
+* Remove references to `spack.definitions[].ROOT_*`
+
 ## 2-0-2
 
 * Make reserved definition `_injection` optional
