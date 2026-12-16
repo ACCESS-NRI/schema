@@ -1,5 +1,5 @@
 {
-  "$id": "https://raw.githubusercontent.com/ACCESS-NRI/schema/main/au.org.access-nri/model/deployment/config/auto-configs-pr/1-0-0.json",
+  "$id": "https://raw.githubusercontent.com/ACCESS-NRI/schema/main/au.org.access-nri/model/deployment/config/auto-configs-pr/1-0-2.json",
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "Schema for MDR config/auto-configs-pr.json files",
   "description": "This schema is used to configure the creation of model configuration repository Pull Requests from Prerelease builds of Climate Models",
@@ -24,6 +24,12 @@
           "default": "gadi",
           "description": "The target HPC system for this profile.",
           "enum": ["gadi"]
+        },
+        "spack_manifest": {
+          "type": "string",
+          "default": "spack.yaml",
+          "description": "Path to the spack manifest, relative to the MDR root, whose latest Prerelease in the PR this profile's configs are updated to use.",
+          "pattern": "^([A-Za-z0-9_][A-Za-z0-9_/-]*/)?spack\\.yaml$"
         },
         "configs": {
           "type": "object",
